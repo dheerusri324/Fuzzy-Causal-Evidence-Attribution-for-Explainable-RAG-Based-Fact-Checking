@@ -31,3 +31,45 @@ scratch/*.tmp
 # Copyrighted Reference Paper (Preserved locally; full text redistributed only via publisher citation)
 Explaining_the_Role_of_Evidence_in_Data-Driven_Fact-Checking.pdf
 
+# Secrets and local environment files
+.env
+.env.*
+
+# Archives (ZIP sourcepacks, paper writing-pack archives, backups)
+*.zip
+
+# Personal seminar reports, formatting guidelines, generated DOCX/PDF deliverables, and paper-update packs
+*.docx
+/FinalYearProject*.pdf
+/FinalYearProject_Consistency_Audit.md
+/Fuzzy_Causal_Research_Paper_Update_*/
+
+# Temporary local report-generation scripts, assets, and rendered-page directories
+/autovera_rendered_pages/
+/final_rendered_pages/
+/final_reviewed_rendered_pages/
+/pdf_rendered_pages/
+/apply_corrections.py
+/generate_diagram.py
+/generate_final_document.py
+/insert_preliminary_pages.py
+/update_docx_image.py
+/update_toc_and_lof.py
+/export_pdf.ps1
+/export_final_pdf.ps1
+/render_autovera.ps1
+/render_final_pdf.ps1
+/render_pdf_pages.ps1
+/inspect_math.ps1
+/test_omml.ps1
+/verify_corrected_doc.ps1
+/autovera_logo_crop.png
+/cover_logo.png
+/vasavi_logo_clean.png
+/vasavi_logo_highres.png
+/detailed_architecture_diagram.png
+/fixed_figure31.png
+
+# Temporary local revalidation output directory (outputs/phase11_v2_corrected/ remains tracked)
+/outputs/phase11_v2_revalidation_*/
+
